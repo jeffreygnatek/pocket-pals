@@ -1,0 +1,21 @@
+# Rust builds and generated previews
+/target/
+/Friends.png
+
+# Local packages
+/dist/
+/*.app/
+/*.dmg
+/*.deb
+/*.tar.gz
+/*.zip
+/*.exe
+/*.pdb
+/*.dSYM/
+
+# Desktop metadata and local settings
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.local
